@@ -1,9 +1,9 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-11-27T19:48:42.580Z",
+ "at": "2026-11-28T18:41:54.668Z",
  "gh": {
   "repos": 43,
-  "followers": 63,
+  "followers": 62,
   "following": 58,
   "bio": "FullStack Developer",
   "org": "BetterCampus",
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "OJITOS PERSAS",
-   "a": "Eslabon Armado, ERRE",
-   "al": "OJITOS PERSAS",
-   "img": "https://i.scdn.co/image/ab67616d00001e02b90ead4339ab55fa0d3c651b",
-   "u": "https://open.spotify.com/track/2uYSP2DhBkq2CVcnyGkfaP",
-   "at": "2026-11-27T18:47:49.307Z"
+   "n": "Excellent",
+   "a": "TRAP SZN, Topboy TGR, Tony Monta, Jøtta, Wallance, Fharid On the Beat, Leroy La L",
+   "al": "TURA",
+   "img": "https://i.scdn.co/image/ab67616d00001e0203732a1d701c77a66cad8af0",
+   "u": "https://open.spotify.com/track/1SDq6h0z8rmCnr5FAUZbg0",
+   "at": "2026-11-28T18:39:02.917Z"
   }
  }
 };
