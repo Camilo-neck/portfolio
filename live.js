@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-11-28T18:41:54.668Z",
+ "at": "2026-11-29T19:01:30.657Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Excellent",
-   "a": "TRAP SZN, Topboy TGR, Tony Monta, Jøtta, Wallance, Fharid On the Beat, Leroy La L",
-   "al": "TURA",
-   "img": "https://i.scdn.co/image/ab67616d00001e0203732a1d701c77a66cad8af0",
-   "u": "https://open.spotify.com/track/1SDq6h0z8rmCnr5FAUZbg0",
-   "at": "2026-11-28T18:39:02.917Z"
+   "n": "El Cantante",
+   "a": "Héctor Lavoe",
+   "al": "Comedia",
+   "img": "https://i.scdn.co/image/ab67616d00001e024a8c66809d9bb7b8e1806099",
+   "u": "https://open.spotify.com/track/5Uve0jm1RgxKWzdSvncBDO",
+   "at": "2026-11-29T17:39:53.300Z"
   }
  }
 };
