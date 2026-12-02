@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-11-30T23:55:59.671Z",
+ "at": "2026-12-02T08:31:48.530Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -56,6 +56,27 @@ var LIVE = {
  "sp": {
   "tracks": [
    {
+    "n": "You Rock My World",
+    "a": "Michael Jackson",
+    "al": "Invincible",
+    "img": "https://i.scdn.co/image/ab67616d00001e0276bfd700e0c47fae7f2c7b75",
+    "u": "https://open.spotify.com/track/1Lhwn4PqeGpM4LTVUowW76"
+   },
+   {
+    "n": "Love Never Felt So Good",
+    "a": "Michael Jackson, Justin Timberlake",
+    "al": "XSCAPE",
+    "img": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+    "u": "https://open.spotify.com/track/48td6xvpokdYwvbl3JIiXP"
+   },
+   {
+    "n": "Dirty Diana - 2012 Remaster",
+    "a": "Michael Jackson",
+    "al": "Bad (Remastered)",
+    "img": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
+    "u": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK"
+   },
+   {
     "n": "Chicago",
     "a": "Michael Jackson",
     "al": "XSCAPE",
@@ -68,27 +89,6 @@ var LIVE = {
     "al": "UBPTS 2.0",
     "img": "https://i.scdn.co/image/ab67616d00001e02b853360b2c701a880633cc1b",
     "u": "https://open.spotify.com/track/0fCnephwx8cLol4TYDhl3J"
-   },
-   {
-    "n": "MOSCHINO",
-    "a": "Topboy TGR",
-    "al": "MOSCHINO",
-    "img": "https://i.scdn.co/image/ab67616d00001e02a6ccf82816a06a401aa2dd48",
-    "u": "https://open.spotify.com/track/7JiwvqCk2sI1dXkIrbgaTx"
-   },
-   {
-    "n": "You Rock My World",
-    "a": "Michael Jackson",
-    "al": "Invincible",
-    "img": "https://i.scdn.co/image/ab67616d00001e0276bfd700e0c47fae7f2c7b75",
-    "u": "https://open.spotify.com/track/1Lhwn4PqeGpM4LTVUowW76"
-   },
-   {
-    "n": "Dirty Diana - 2012 Remaster",
-    "a": "Michael Jackson",
-    "al": "Bad (Remastered)",
-    "img": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
-    "u": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK"
    }
   ],
   "artists": [
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Who Is It",
-   "a": "Michael Jackson",
-   "al": "Dangerous",
-   "img": "https://i.scdn.co/image/ab67616d00001e02bf4cf0f48b94d0c8297b751a",
-   "u": "https://open.spotify.com/track/4HWcWgleTuUAWnVPNwW4CM",
-   "at": "2026-11-30T23:03:06.195Z"
+   "n": "WILDFLOWER",
+   "a": "Billie Eilish",
+   "al": "HIT ME HARD AND SOFT",
+   "img": "https://i.scdn.co/image/ab67616d00001e0271d62ea7ea8a5be92d3c1f62",
+   "u": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h",
+   "at": "2026-12-02T03:06:47.605Z"
   }
  }
 };
