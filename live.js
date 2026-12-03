@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-02T08:31:48.530Z",
+ "at": "2026-12-03T13:08:24.602Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -77,18 +77,18 @@ var LIVE = {
     "u": "https://open.spotify.com/track/0AcgKF7kbSoCkh3n7vlHwK"
    },
    {
+    "n": "Niche Panda",
+    "a": "TRAP SZN, Topboy TGR, Tony Monta, Leroy La L, Fharid On the Beat, Wallance",
+    "al": "Niche Panda",
+    "img": "https://i.scdn.co/image/ab67616d00001e0287c1316a4296e5a4218f7263",
+    "u": "https://open.spotify.com/track/5ekGBSA2xAp4oQt2EUN0fE"
+   },
+   {
     "n": "Chicago",
     "a": "Michael Jackson",
     "al": "XSCAPE",
     "img": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
     "u": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP"
-   },
-   {
-    "n": "DESTACADAS",
-    "a": "Topboy TGR, Fharid On the Beat",
-    "al": "UBPTS 2.0",
-    "img": "https://i.scdn.co/image/ab67616d00001e02b853360b2c701a880633cc1b",
-    "u": "https://open.spotify.com/track/0fCnephwx8cLol4TYDhl3J"
    }
   ],
   "artists": [
@@ -103,14 +103,14 @@ var LIVE = {
     "u": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
    },
    {
-    "n": "Laufey",
-    "img": "https://i.scdn.co/image/ab6761610000f178c751deb23ed62e7cadfb669a",
-    "u": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
-   },
-   {
     "n": "TRAP SZN",
     "img": "https://i.scdn.co/image/ab6761610000f178b51c47a018c88188e9523dab",
     "u": "https://open.spotify.com/artist/5iWAnyg98DLHQqNf4ExyP2"
+   },
+   {
+    "n": "Laufey",
+    "img": "https://i.scdn.co/image/ab6761610000f178c751deb23ed62e7cadfb669a",
+    "u": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
    },
    {
     "n": "Aventura",
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "WILDFLOWER",
-   "a": "Billie Eilish",
-   "al": "HIT ME HARD AND SOFT",
-   "img": "https://i.scdn.co/image/ab67616d00001e0271d62ea7ea8a5be92d3c1f62",
-   "u": "https://open.spotify.com/track/3QaPy1KgI7nu9FJEQUgn6h",
-   "at": "2026-12-02T03:06:47.605Z"
+   "n": "YO ESTARÉ",
+   "a": "Myke Towers",
+   "al": "LYKE MIIKE",
+   "img": "https://i.scdn.co/image/ab67616d00001e02b072a33b67d3ae47abc1e994",
+   "u": "https://open.spotify.com/track/7B6dJ8IurDuUS9TCIR7zCX",
+   "at": "2026-12-03T00:21:05.062Z"
   }
  }
 };
