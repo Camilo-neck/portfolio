@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-03T13:08:24.602Z",
+ "at": "2026-12-04T19:37:22.851Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "YO ESTARÉ",
-   "a": "Myke Towers",
-   "al": "LYKE MIIKE",
-   "img": "https://i.scdn.co/image/ab67616d00001e02b072a33b67d3ae47abc1e994",
-   "u": "https://open.spotify.com/track/7B6dJ8IurDuUS9TCIR7zCX",
-   "at": "2026-12-03T00:21:05.062Z"
+   "n": "五等分の花嫁～ありがとうの花～",
+   "a": "中野家の五つ子",
+   "al": "TVアニメ「五等分の花嫁」5th Anniversary Best Album",
+   "img": "https://i.scdn.co/image/ab67616d00001e02b9655ffa46b6f8d88e4f9420",
+   "u": "https://open.spotify.com/track/4K6HYm0ZSWCZLGDun4d3eO",
+   "at": "2026-12-04T18:21:44.048Z"
   }
  }
 };
