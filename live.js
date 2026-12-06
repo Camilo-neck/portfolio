@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-05T19:07:23.952Z",
+ "at": "2026-12-06T19:04:20.678Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "The Way You Make Me Feel - 2012 Remaster",
-   "a": "Michael Jackson",
-   "al": "Bad (Remastered)",
-   "img": "https://i.scdn.co/image/ab67616d00001e02eb2087dcd1eb61f833bdedff",
-   "u": "https://open.spotify.com/track/76HKOVWqsEg26SECtmw7Rz",
-   "at": "2026-12-05T16:09:29.299Z"
+   "n": "Flor Pálida",
+   "a": "Marc Anthony",
+   "al": "3.0",
+   "img": "https://i.scdn.co/image/ab67616d00001e02b74db21e2951b303593b6b7a",
+   "u": "https://open.spotify.com/track/47TyfLrGhYHHyyQWk64d0M",
+   "at": "2026-12-06T16:10:35.554Z"
   }
  }
 };
