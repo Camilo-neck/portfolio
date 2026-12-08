@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-06T19:04:20.678Z",
+ "at": "2026-12-08T00:21:01.962Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Flor Pálida",
-   "a": "Marc Anthony",
-   "al": "3.0",
-   "img": "https://i.scdn.co/image/ab67616d00001e02b74db21e2951b303593b6b7a",
-   "u": "https://open.spotify.com/track/47TyfLrGhYHHyyQWk64d0M",
-   "at": "2026-12-06T16:10:35.554Z"
+   "n": "Abusadora",
+   "a": "Wisin & Yandel",
+   "al": "La Revolución - Evolution (International Version)",
+   "img": "https://i.scdn.co/image/ab67616d00001e02278c65c4c1f3a7f5f5bdf671",
+   "u": "https://open.spotify.com/track/5nR0AuLqlOHoHZ7fehUYuF",
+   "at": "2026-12-07T21:28:46.317Z"
   }
  }
 };
