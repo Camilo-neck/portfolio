@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-08T00:21:01.962Z",
+ "at": "2026-12-08T22:13:47.656Z",
  "gh": {
   "repos": 43,
   "followers": 62,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Abusadora",
-   "a": "Wisin & Yandel",
-   "al": "La Revolución - Evolution (International Version)",
-   "img": "https://i.scdn.co/image/ab67616d00001e02278c65c4c1f3a7f5f5bdf671",
-   "u": "https://open.spotify.com/track/5nR0AuLqlOHoHZ7fehUYuF",
-   "at": "2026-12-07T21:28:46.317Z"
+   "n": "Voy a Beber",
+   "a": "Nicky Jam",
+   "al": "Nicky Jam Hits",
+   "img": "https://i.scdn.co/image/ab67616d00001e022ea6855719d25db04428b097",
+   "u": "https://open.spotify.com/track/7L6OH2Vvayl3qMnmZxhsNh",
+   "at": "2026-12-08T02:33:55.601Z"
   }
  }
 };
