@@ -1,9 +1,9 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-08T22:13:47.656Z",
+ "at": "2026-12-10T01:18:36.767Z",
  "gh": {
   "repos": 43,
-  "followers": 62,
+  "followers": 63,
   "following": 58,
   "bio": "FullStack Developer",
   "org": "BetterCampus",
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Voy a Beber",
-   "a": "Nicky Jam",
-   "al": "Nicky Jam Hits",
-   "img": "https://i.scdn.co/image/ab67616d00001e022ea6855719d25db04428b097",
-   "u": "https://open.spotify.com/track/7L6OH2Vvayl3qMnmZxhsNh",
-   "at": "2026-12-08T02:33:55.601Z"
+   "n": "Let Go",
+   "a": "Ark Patrol, Veronika Redd",
+   "al": "Let Go (Remixes)",
+   "img": "https://i.scdn.co/image/ab67616d00001e026318a82d467fde4625f42a94",
+   "u": "https://open.spotify.com/track/372g2oRhOnSu1IcxqZe9m6",
+   "at": "2026-12-09T19:26:45.108Z"
   }
  }
 };
