@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-10T01:18:36.767Z",
+ "at": "2026-12-11T04:11:32.412Z",
  "gh": {
   "repos": 43,
   "followers": 63,
@@ -56,13 +56,6 @@ var LIVE = {
  "sp": {
   "tracks": [
    {
-    "n": "Niche Panda",
-    "a": "TRAP SZN, Topboy TGR, Tony Monta, Leroy La L, Fharid On the Beat, Wallance",
-    "al": "Niche Panda",
-    "img": "https://i.scdn.co/image/ab67616d00001e0287c1316a4296e5a4218f7263",
-    "u": "https://open.spotify.com/track/5ekGBSA2xAp4oQt2EUN0fE"
-   },
-   {
     "n": "You Rock My World",
     "a": "Michael Jackson",
     "al": "Invincible",
@@ -89,6 +82,13 @@ var LIVE = {
     "al": "XSCAPE",
     "img": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
     "u": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP"
+   },
+   {
+    "n": "Remember the Time",
+    "a": "Michael Jackson",
+    "al": "Dangerous",
+    "img": "https://i.scdn.co/image/ab67616d00001e02bf4cf0f48b94d0c8297b751a",
+    "u": "https://open.spotify.com/track/4jnFqNWeJCeCRHc4HCdxfd"
    }
   ],
   "artists": [
@@ -108,23 +108,23 @@ var LIVE = {
     "u": "https://open.spotify.com/artist/5iWAnyg98DLHQqNf4ExyP2"
    },
    {
-    "n": "ARIA VEGA",
-    "img": "https://i.scdn.co/image/ab6761610000f17890a0707fd6b5625fece719ee",
-    "u": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X"
-   },
-   {
     "n": "Laufey",
     "img": "https://i.scdn.co/image/ab6761610000f178c751deb23ed62e7cadfb669a",
     "u": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+   },
+   {
+    "n": "ARIA VEGA",
+    "img": "https://i.scdn.co/image/ab6761610000f17890a0707fd6b5625fece719ee",
+    "u": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X"
    }
   ],
   "last": {
-   "n": "Let Go",
-   "a": "Ark Patrol, Veronika Redd",
-   "al": "Let Go (Remixes)",
-   "img": "https://i.scdn.co/image/ab67616d00001e026318a82d467fde4625f42a94",
-   "u": "https://open.spotify.com/track/372g2oRhOnSu1IcxqZe9m6",
-   "at": "2026-12-09T19:26:45.108Z"
+   "n": "Sweet Boy",
+   "a": "Malcolm Todd",
+   "al": "Sweet Boy",
+   "img": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
+   "u": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
+   "at": "2026-12-11T04:06:14.522Z"
   }
  }
 };
