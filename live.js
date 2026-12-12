@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-11T04:11:32.412Z",
+ "at": "2026-12-12T03:58:23.785Z",
  "gh": {
   "repos": 43,
   "followers": 63,
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "Sweet Boy",
-   "a": "Malcolm Todd",
-   "al": "Sweet Boy",
-   "img": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
-   "u": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
-   "at": "2026-12-11T04:06:14.522Z"
+   "n": "Out of Time",
+   "a": "The Weeknd",
+   "al": "Dawn FM",
+   "img": "https://i.scdn.co/image/ab67616d00001e024ab2520c2c77a1d66b9ee21d",
+   "u": "https://open.spotify.com/track/2SLwbpExuoBDZBpjfefCtV",
+   "at": "2026-12-12T01:33:14.305Z"
   }
  }
 };
