@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-12T03:58:23.785Z",
+ "at": "2026-12-13T02:35:26.489Z",
  "gh": {
   "repos": 43,
   "followers": 63,
@@ -98,14 +98,14 @@ var LIVE = {
     "u": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
    },
    {
-    "n": "Topboy TGR",
-    "img": "https://i.scdn.co/image/ab6761610000f17859bb182d571556cd0939c9dc",
-    "u": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
-   },
-   {
     "n": "TRAP SZN",
     "img": "https://i.scdn.co/image/ab6761610000f178b51c47a018c88188e9523dab",
     "u": "https://open.spotify.com/artist/5iWAnyg98DLHQqNf4ExyP2"
+   },
+   {
+    "n": "Topboy TGR",
+    "img": "https://i.scdn.co/image/ab6761610000f17859bb182d571556cd0939c9dc",
+    "u": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
    },
    {
     "n": "Laufey",
@@ -113,18 +113,18 @@ var LIVE = {
     "u": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
    },
    {
-    "n": "ARIA VEGA",
-    "img": "https://i.scdn.co/image/ab6761610000f17890a0707fd6b5625fece719ee",
-    "u": "https://open.spotify.com/artist/3e9aKKEgSOjIQS9gv2Nr1X"
+    "n": "Kris R.",
+    "img": "https://i.scdn.co/image/ab6761610000f178c1a61533348531d34a53df8c",
+    "u": "https://open.spotify.com/artist/3i6lAgVHplDXb6zrjIeBeK"
    }
   ],
   "last": {
-   "n": "Out of Time",
-   "a": "The Weeknd",
-   "al": "Dawn FM",
-   "img": "https://i.scdn.co/image/ab67616d00001e024ab2520c2c77a1d66b9ee21d",
-   "u": "https://open.spotify.com/track/2SLwbpExuoBDZBpjfefCtV",
-   "at": "2026-12-12T01:33:14.305Z"
+   "n": "It's A Wrap - Edit",
+   "a": "Mariah Carey",
+   "al": "It's A Wrap",
+   "img": "https://i.scdn.co/image/ab67616d00001e0251e3bd67ceec687e2c31ab96",
+   "u": "https://open.spotify.com/track/605nj68swxBg9YySv66Ja3",
+   "at": "2026-12-13T00:21:43.013Z"
   }
  }
 };
