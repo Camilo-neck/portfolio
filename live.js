@@ -1,9 +1,9 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-13T02:35:26.489Z",
+ "at": "2026-12-14T02:21:32.698Z",
  "gh": {
   "repos": 43,
-  "followers": 63,
+  "followers": 62,
   "following": 58,
   "bio": "FullStack Developer",
   "org": "BetterCampus",
@@ -119,12 +119,12 @@ var LIVE = {
    }
   ],
   "last": {
-   "n": "It's A Wrap - Edit",
-   "a": "Mariah Carey",
-   "al": "It's A Wrap",
-   "img": "https://i.scdn.co/image/ab67616d00001e0251e3bd67ceec687e2c31ab96",
-   "u": "https://open.spotify.com/track/605nj68swxBg9YySv66Ja3",
-   "at": "2026-12-13T00:21:43.013Z"
+   "n": "En Barranquilla Me Quedo",
+   "a": "Joe Arroyo, La Verdad",
+   "al": "Joe Arroyo Inmortal, Vol. 2",
+   "img": "https://i.scdn.co/image/ab67616d00001e02c3fb301bdf8dc2a3a40e5ead",
+   "u": "https://open.spotify.com/track/6p7oN8cSDvGwCm8PP2MPUY",
+   "at": "2026-12-14T01:43:19.030Z"
   }
  }
 };
