@@ -1,6 +1,6 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-16T04:56:45.797Z",
+ "at": "2026-12-16T20:10:27.357Z",
  "gh": {
   "repos": 43,
   "followers": 62,
