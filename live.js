@@ -1,9 +1,9 @@
 /* Generado por scripts/live.mjs (GitHub Actions, cada día). No editar a mano. */
 var LIVE = {
- "at": "2026-12-21T20:05:04.650Z",
+ "at": "2026-12-22T17:51:39.084Z",
  "gh": {
   "repos": 43,
-  "followers": 62,
+  "followers": 60,
   "following": 58,
   "bio": "FullStack Developer",
   "org": "BetterCampus",
